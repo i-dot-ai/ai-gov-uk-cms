@@ -371,6 +371,44 @@ collections:
         widget: "string"
         required: false
 
+  - label: "News"
+    name: "news"
+    folder: "content/news"
+    create: true
+    fields:
+      - label: "Title"
+        name: "title"
+        widget: "string"
+      - label: "Summary"
+        name: "summary"
+        widget: "string"
+      - label: "Date"
+        name: "date"
+        widget: "datetime"
+        required: false
+        date_format: "YYYY-MM-DD"
+        default: "{{now}}"
+      - label: "Link URL"
+        name: "linkUrl"
+        widget: "string"
+      - label: "Link Text"
+        name: "linkText"
+        widget: "string"
+        hint: "Say where the read more link will go. E.g. 'read more on MHCLG Digitial'"
+      - label: "Lead Image"
+        name: "leadImage"
+        required: false
+        widget: "image"
+        allow_multiple: false
+      - label: "Lead Image Alt Text"
+        name: "leadImageAlt"
+        widget: "string"
+        required: false
+      - label: "Lead Image Caption"
+        name: "leadImageCaption"
+        widget: "string"
+        required: false
+
   - label: "Reports"
     name: "reports"
     folder: "content/reports"
