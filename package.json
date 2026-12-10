@@ -9,13 +9,14 @@
   "author": "",
   "dependencies": {
     "@11ty/eleventy": "^3.1.2",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "dotenv": "^16.4.5",
     "sharp": "^0.35.4"
   },
   "overrides": {
-    "minimatch@<11.0.1": "11.0.1",
+    "minimatch@<11.0.11": "11.0.11",
     "picomatch@<=4.0.4": "4.0.4",
-    "liquidjs@<=10.27.1": "10.27.2"
+    "liquidjs@<=10.27.1": "10.27.2",
+    "posthtml-parser@<0.13.0": "0.13.0"
   }
 }
